@@ -17,4 +17,4 @@ I've used Python library eyeD3 for editing the ID3 header (MP3 file metadata).
 ### Disclaimer
 I have only ever used this script to fix files obtained through legal methods (either free distributions of music or online purchase). I do not promote downloading music illegally and will not be held responsible for any damaged caused by either this script or files it was ran on. Use it your own risk!
 
-Otherwise, feel free to borrow and pull request.
+Otherwise, feel free to borrow anything from the code and pull request.
